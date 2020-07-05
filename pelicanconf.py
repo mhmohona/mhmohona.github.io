@@ -46,7 +46,7 @@ MARKUP = ('md', 'ipynb')
 #IGNORE_FILES = [".ipynb_checkpoints"] 
 
 
-from pelican_jupyter import markup as nb_markup
-PLUGINS = [nb_markup]
+#from pelican_jupyter import markup as nb_markup
+#PLUGINS = [nb_markup]
 
-IGNORE_FILES = [".ipynb_checkpoints"]
+#IGNORE_FILES = [".ipynb_checkpoints"]
