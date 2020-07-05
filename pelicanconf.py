@@ -40,13 +40,13 @@ THEME = 'theme/elegant'
 
 MARKUP = ('md', 'ipynb')
 
-#PLUGIN_PATH = './plugins'
-#PLUGINS = ['ipynb.markup']
-#PLUGINS = ['sitemap', 'pelican-ipynb.markup']
-#IGNORE_FILES = [".ipynb_checkpoints"] 
+PLUGIN_PATH = './plugins'
+PLUGINS = ['ipynb.markup']
+PLUGINS = ['sitemap', 'pelican-ipynb.markup']
+IGNORE_FILES = [".ipynb_checkpoints"] 
 
 
-from pelican_jupyter import markup as nb_markup
-PLUGINS = [nb_markup]
+#from pelican_jupyter import markup as nb_markup
+#PLUGINS = [nb_markup]
 
-IGNORE_FILES = [".ipynb_checkpoints"]
+#IGNORE_FILES = [".ipynb_checkpoints"]
