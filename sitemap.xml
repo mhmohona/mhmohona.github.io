@@ -5,35 +5,35 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
 <loc>/</loc>
-<lastmod>2020-07-06T01:43:47-00:00</lastmod>
+<lastmod>2020-12-12T16:41:23-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>/tags.html</loc>
-<lastmod>2020-07-06T01:43:47-00:00</lastmod>
+<lastmod>2020-12-12T16:41:23-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>/categories.html</loc>
-<lastmod>2020-07-06T01:43:47-00:00</lastmod>
+<lastmod>2020-12-12T16:41:23-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>/authors.html</loc>
-<lastmod>2020-07-06T01:43:47-00:00</lastmod>
+<lastmod>2020-12-12T16:41:23-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>/archives.html</loc>
-<lastmod>2020-07-06T01:43:47-00:00</lastmod>
+<lastmod>2020-12-12T16:41:23-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
@@ -60,8 +60,22 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 </url>
 
 <url>
+<loc>/its-all-about-rasa-the-opensource-chatbot-framework.html</loc>
+<lastmod>2020-01-19T00:00:00+06:00</lastmod>
+<changefreq>always</changefreq>
+<priority>1</priority>
+</url>
+
+<url>
 <loc>/category/aboutme.html</loc>
 <lastmod>2020-07-01T07:19:00+06:02</lastmod>
+<changefreq>hourly</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>/category/chatbot.html</loc>
+<lastmod>2020-01-19T00:00:00+06:02</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
