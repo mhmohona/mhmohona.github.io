@@ -4,7 +4,7 @@
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="/theme/css/style.min.css?88d4f5e8">
+<link rel="stylesheet" href="/theme/css/style.min.css?fc5adb95">
 
         <link rel="dns-prefetch" href="//fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
@@ -16,16 +16,16 @@
 
 <meta name="keywords" content="chatbot, NLP, ChatBot, " />
 
-<meta property="og:title" content="It&#39;s all about Rasa: the opensource Chatbot framework!"/>
+<meta property="og:title" content="It&#39;s all about Rasa: the opensource Chatbot framework! "/>
 <meta property="og:url" content="/its-all-about-rasa-the-opensource-chatbot-framework" />
 <meta property="og:description" content="Rasa Open Source is a machine learning framework for automated text and voice-based conversations. Rasa X is a tool that helps you build, improve, and deploy AI Assistants that are powered by the Rasa Open Source framework. Getting start:¶ NLU understands the user’s message based on the previous training …" />
 <meta property="og:site_name" content="Mahfuza&#39;s Memoization" />
 <meta property="og:article:author" content="Mahfuza Humayra Mohona" />
 <meta property="og:article:published_time" content="2020-01-19T00:00:00+06:00" />
-<meta name="twitter:title" content="It&#39;s all about Rasa: the opensource Chatbot framework!">
+<meta name="twitter:title" content="It&#39;s all about Rasa: the opensource Chatbot framework! ">
 <meta name="twitter:description" content="Rasa Open Source is a machine learning framework for automated text and voice-based conversations. Rasa X is a tool that helps you build, improve, and deploy AI Assistants that are powered by the Rasa Open Source framework. Getting start:¶ NLU understands the user’s message based on the previous training …">
 
-        <title>It&#39;s all about Rasa: the opensource Chatbot framework! · Mahfuza&#39;s Memoization
+        <title>It&#39;s all about Rasa: the opensource Chatbot framework!  · Mahfuza&#39;s Memoization
 </title>
         <link rel="shortcut icon" href="/theme/images/favicon.ico" type="image/x-icon" />
         <link rel="icon" href="/theme/images/apple-touch-icon-152x152.png" type="image/png" />
@@ -103,50 +103,34 @@
 <p>Rasa Open Source is a machine learning framework for automated text and voice-based conversations. Rasa X is a tool that helps you build, improve, and deploy AI Assistants that are powered by the Rasa Open Source framework.</p>
 <h2 id="getting-start">Getting start:<a class="headerlink" href="#getting-start" title="Permanent link">¶</a></h2>
 <p>NLU understands the user’s message based on the previous training data been provided:</p>
-<p><img align="left" src="rasa/rasaintro_middle.png" style="padding-right: 10px"/>
+<p><img align="left" src="rasa/rasaintro_middle.png"/>
 <strong>Intent classification:</strong> Interpreting meaning based on predefined intents (Example: “Please send the confirmation to mhm@example.com” is a send_confirmation intent with 93% confidence).
 <strong>Entity extraction:</strong> Recognizing structured data (Example: mhm@example.com is an email).</p>
 <p>Core decides what happens next in this conversation. Its machine learning-based dialogue management predicts the next best action based on the input from NLU, the conversation history, and your training data. (Example: Core has the confidence of 87% that ask_primary_change is the next best action to confirm with the user if they want to change their primary contact information.)</p>
 <p><img align="center" src="rasa/rasaintro_end.png"/></p>
-<p>For more details, you can check <a href="https://rasa.com/docs/">Official documentation</a>, <a href="https://github.com/RasaHQ/rasa">GitHub repo</a> and <a href="https://www.youtube.com/channel/UCJ0V6493mLvqdiVwOKWBODQ">YouTube Channel</a></p>
+<p>Official documentation: rasa.com/docs/rasa/user-guide/rasa-tutorial/</p>
+<p>GitHub repo: github.com/RasaHQ/rasa</p>
+<p>YouTube Channel: youtube.com/channel/UCJ0V6493mLvqdiVwOKWBODQ</p>
 <h2 id="creating-project">Creating project:<a class="headerlink" href="#creating-project" title="Permanent link">¶</a></h2>
-<p>Create a virtual environment (For Windows):</p>
-<div class="highlight"><pre><span></span><code>python -m venv — system-site-packages ./venv
-</code></pre></div>
-<p>Activate the virtual environment:</p>
-<div class="highlight"><pre><span></span><code>.<span class="se">\v</span>env<span class="se">\S</span>cripts<span class="se">\a</span>ctivate
-</code></pre></div>
-<p>Install rasa:</p>
-<div class="highlight"><pre><span></span><code>pip install rasa
-</code></pre></div>
-<p>Create an initial project on rasa:</p>
-<div class="highlight"><pre><span></span><code>rasa init
-</code></pre></div>
-<p>This command will create following files:</p>
-<p>It creates the following files:</p>
-<div class="highlight"><pre><span></span><code>.
-├── actions.py
-├── config.yml <span class="o">(</span>Configuration of your NLU and Core models<span class="o">)</span>
-├── credentials.yml
-├── data
-│   ├── nlu.yml <span class="o">(</span>NLU training data<span class="o">)</span>
-│   └── stories.yml <span class="o">(</span>stories<span class="o">)</span>
-├── domain.yml <span class="o">(</span>assistant’s domain<span class="o">)</span>
-├── endpoints.yml
-├── models
-│   └── &lt;timestamp&gt;.tar.gz
-</code></pre></div>
-<p>Train your bot:</p>
-<div class="highlight"><pre><span></span><code>rasa train
-</code></pre></div>
-<p>Run project:</p>
-<div class="highlight"><pre><span></span><code>rasa run actions
-</code></pre></div>
-<p>Now you are ready to play with your own chatbot! </p>
+<p>Create a virtual environment:
+<code>python -m venv — system-site-packages ./venv</code></p>
+<p>Activate the virtual environment:
+<code>.\venv\Scripts\activate</code></p>
+<p>Install rasa x:
+<code>pip install rasa-x — extra-index-url https://pypi.rasa.com/simple</code></p>
+<p>Create an initial project on rasa:
+<code>rasa init — no-prompt</code></p>
+<p>Train your bot:
+<code>rasa train</code></p>
+<p>Run project:
+<code>rasa shell</code> (for rasa)
+<code>rasa x</code> (for rasa x)</p>
+<p>This will work for all Mac, Windows, and Linux systems.
+Now you are ready to play with your own chatbot! </p>
 
 
-            
-
+             
+ 
             
             
             
@@ -289,8 +273,8 @@
 
 
     <div id="fpowered">
-        Powered by: <a href="https://github.com/mhmohona" title="My GitHub Home Page" target="_blank" rel="nofollow noopener noreferrer">mhmohona</a>
-        <!-- Theme: <a href="https://elegant.oncrashreboot.com/" title="Theme Elegant Home Page" target="_blank" rel="nofollow noopener noreferrer">Elegant</a> -->
+        Powered by: <a href="http://getpelican.com/" title="Pelican Home Page" target="_blank" rel="nofollow noopener noreferrer">Pelican</a>
+        Theme: <a href="https://elegant.oncrashreboot.com/" title="Theme Elegant Home Page" target="_blank" rel="nofollow noopener noreferrer">Elegant</a>
     </div>
 </footer>            <script src="//code.jquery.com/jquery.min.js"></script>
         <script src="//netdna.bootstrapcdn.com/twitter-bootstrap/2.3.2/js/bootstrap.min.js"></script>

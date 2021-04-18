@@ -7,9 +7,9 @@ div.applause_button {
     & div.style-root {
       /* We are forced to use important because applause-button has defined
        * style on the element */
-      fill: green !important;
-      stroke: green !important;
-      color: green !important;
+      fill: maroon !important;
+      stroke: maroon !important;
+      color: maroon !important;
     }
   }
 }
