@@ -1,0 +1,4 @@
+[submodule "output"]
+    path = output
+    url = https://github.com/mhmohona/mhmohona.github.io.git
+    ignore = all
