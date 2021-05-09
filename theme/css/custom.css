@@ -30,3 +30,12 @@ a:not(.collapsed).accordion-toggle.category-title-inside-accordion {
   border-radius: var(--borderRadius);
   color: #fff;
 }
+
+/* Article */
+.article-content ul:not(.related-posts-list):not(.articles-timeline) {
+  font-size: inherit;
+  list-style-type: disc;
+}
+.article-content ul.related-posts-list {
+  list-style-type: circle;
+}
