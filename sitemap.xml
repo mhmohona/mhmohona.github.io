@@ -5,51 +5,58 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
 <loc>/</loc>
-<lastmod>2021-05-09T21:16:35-00:00</lastmod>
+<lastmod>2021-12-17T21:45:08-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>/tags.html</loc>
-<lastmod>2021-05-09T21:16:35-00:00</lastmod>
+<lastmod>2021-12-17T21:45:08-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>/categories.html</loc>
-<lastmod>2021-05-09T21:16:35-00:00</lastmod>
+<lastmod>2021-12-17T21:45:08-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>/authors.html</loc>
-<lastmod>2021-05-09T21:16:35-00:00</lastmod>
+<lastmod>2021-12-17T21:45:08-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>/archives</loc>
-<lastmod>2021-05-09T21:16:35-00:00</lastmod>
+<lastmod>2021-12-17T21:45:08-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>/search</loc>
-<lastmod>2021-05-09T21:16:35-00:00</lastmod>
+<lastmod>2021-12-17T21:45:08-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
 
 <url>
 <loc>/404.html</loc>
-<lastmod>2021-05-09T21:16:35-00:00</lastmod>
+<lastmod>2021-12-17T21:45:08-00:00</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
+</url>
+
+<url>
+<loc>/introduction-outreachy-series</loc>
+<lastmod>2021-12-16T00:00:00+06:00</lastmod>
+<changefreq>always</changefreq>
+<priority>1</priority>
 </url>
 
 <url>
@@ -61,6 +68,13 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
 <loc>/60-days-of-udacity</loc>
+<lastmod>2019-09-13T00:00:00+06:00</lastmod>
+<changefreq>always</changefreq>
+<priority>1</priority>
+</url>
+
+<url>
+<loc>/go-troubleshooting</loc>
 <lastmod>2019-09-13T00:00:00+06:00</lastmod>
 <changefreq>always</changefreq>
 <priority>1</priority>
@@ -81,6 +95,13 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 </url>
 
 <url>
+<loc>/category/go</loc>
+<lastmod>2019-09-13T00:00:00+06:02</lastmod>
+<changefreq>hourly</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
 <loc>/category/mozilla-community</loc>
 <lastmod>2016-05-25T00:00:00+06:02</lastmod>
 <changefreq>hourly</changefreq>
@@ -88,8 +109,36 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 </url>
 
 <url>
+<loc>/category/outreachy</loc>
+<lastmod>2021-12-16T00:00:00+06:02</lastmod>
+<changefreq>hourly</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
 <loc>/category/udacity</loc>
 <lastmod>2019-09-13T00:00:00+06:02</lastmod>
+<changefreq>hourly</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>/tag/outreachy</loc>
+<lastmod>2021-12-16T00:00:00+06:02</lastmod>
+<changefreq>hourly</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>/tag/open-source</loc>
+<lastmod>2021-12-16T00:00:00+06:02</lastmod>
+<changefreq>hourly</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>/tag/wikimedia</loc>
+<lastmod>2021-12-16T00:00:00+06:02</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
@@ -116,6 +165,20 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 </url>
 
 <url>
+<loc>/tag/go</loc>
+<lastmod>2019-09-13T00:00:00+06:02</lastmod>
+<changefreq>hourly</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
+<loc>/tag/troubleshooting</loc>
+<lastmod>2019-09-13T00:00:00+06:02</lastmod>
+<changefreq>hourly</changefreq>
+<priority>0.5</priority>
+</url>
+
+<url>
 <loc>/tag/mozilla</loc>
 <lastmod>2016-05-25T00:00:00+06:02</lastmod>
 <changefreq>hourly</changefreq>
@@ -131,7 +194,7 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
 <loc>/author/mahfuza-humayra-mohona.html</loc>
-<lastmod>2020-01-19T00:00:00+06:02</lastmod>
+<lastmod>2021-12-16T00:00:00+06:02</lastmod>
 <changefreq>hourly</changefreq>
 <priority>0.5</priority>
 </url>
