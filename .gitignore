@@ -1,0 +1,52 @@
+# The directory Mix will write compiled artifacts to.
+/_build/
+
+# If you run "mix test --cover", coverage assets end up here.
+/cover/
+
+# The directory Mix downloads your dependencies sources to.
+/deps/
+
+# Where third-party dependencies like ExDoc output generated docs.
+/doc/
+
+# Ignore .fetch files in case you like to edit your project deps directly.
+/.fetch
+
+# If the VM crashes, it generates a dump file, you may want to add it to gitignore.
+erl_crash.dump
+
+# Also ignore archive artifacts (built via "mix archive.build").
+*.ez
+
+# Ignore package tarball (built via "mix hex.build").
+*.tar
+
+# Temporary files, for example, from tests.
+*.tmp
+
+# Ignore files from esbuild
+/priv/static/assets/app.js
+/priv/static/assets/app.js.map
+
+# Ignore files from tailwind
+/priv/static/assets/app.css
+/priv/static/assets/app.css.map
+
+# Ignore node_modules
+/node_modules/
+
+# Ignore old Jekyll/Pelican files
+*.html
+!404.html
+/theme/
+/tipuesearch_content.js
+/category/
+/tag/
+/author/
+/categories.html
+/tags.html
+/authors.html
+/archives.html
+/search.html
+/landing-page-about-hidden.html
