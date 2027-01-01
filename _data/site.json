@@ -14,42 +14,136 @@
       "summary": "Intern to mentor/admin in Wikimedia GSoC and Outreachy.",
       "details": "Started as an Outreachy intern matching Wikipedia articles with Wikidata using Python, returned as GSoC 2024 intern building Scribe-Data CLI, then stayed as mentor and program administrator helping newcomers through GSoC and Outreachy.",
       "url": "https://github.com/scribe-org/Scribe-Data",
-      "label": "Scribe-Data on GitHub"
+      "label": "Scribe-Data on GitHub",
+      "points": [
+        "Outreachy intern, Round 23: built an automated system matching new Wikipedia articles with Wikidata items using Python",
+        "Category-based matching reached 100% accuracy in testing",
+        "GSoC 2024 intern: developed Scribe-Data CLI with modular architecture",
+        "Implemented SPARQL queries to interact with Wikidata",
+        "Later mentor and program administrator for GSoC and Outreachy newcomers"
+      ],
+      "links": [
+        {
+          "label": "Scribe-Data on GitHub",
+          "url": "https://github.com/scribe-org/Scribe-Data"
+        },
+        {
+          "label": "My Scribe-Data pull requests",
+          "url": "https://github.com/scribe-org/Scribe-Data/pulls/mhmohona"
+        },
+        {
+          "label": "Outreachy alum page",
+          "url": "https://www.outreachy.org/alums/2021-12/"
+        }
+      ]
     },
     {
       "title": "Mozilla Glean Dictionary",
       "summary": "Documentation so developers understand telemetry data clearly.",
       "details": "Contributed documentation to Mozilla Glean Dictionary, helping developers find and understand telemetry metrics without guessing.",
       "url": "https://github.com/mozilla/glean-dictionary",
-      "label": "Glean Dictionary on GitHub"
+      "label": "Glean Dictionary on GitHub",
+      "points": [
+        "Created 10 pull requests and 5 issues",
+        "Improved functionality and reliability of the Glean Dictionary",
+        "Documentation so developers understand telemetry data clearly"
+      ],
+      "links": [
+        {
+          "label": "Glean Dictionary on GitHub",
+          "url": "https://github.com/mozilla/glean-dictionary"
+        }
+      ]
     },
     {
       "title": "conda-forge",
       "summary": "Documentation and packaging community work.",
       "details": "Community documentation and packaging work, including cf-infra-docs and feedstock maintenance, so contributors can package software with less confusion.",
       "url": "https://github.com/conda-forge/cf-infra-docs",
-      "label": "conda-forge docs"
+      "label": "conda-forge docs",
+      "points": [
+        "Created the mwparserfromhell conda-forge package",
+        "Documentation and packaging community work, including cf-infra-docs",
+        "Helping contributors package software with less confusion"
+      ],
+      "links": [
+        {
+          "label": "conda-forge docs",
+          "url": "https://github.com/conda-forge/cf-infra-docs"
+        },
+        {
+          "label": "mwparserfromhell feedstock",
+          "url": "https://github.com/mhmohona/mwparserfromhell-feedstock"
+        }
+      ]
     },
     {
       "title": "AsyncAPI & WasmEdge",
       "summary": "Season of Docs technical writer for two developer tools.",
       "details": "Google Season of Docs technical writing for AsyncAPI Initiative and WasmEdge Runtime: guides and documentation written for developers meeting the tools for the first time.",
       "url": "https://github.com/mhmohona/writing-portfolio",
-      "label": "Writing portfolio"
+      "label": "Writing portfolio",
+      "points": [
+        "AsyncAPI: transformed documentation for 7 topics, boosting community engagement by 40%",
+        "Architected Killercoda tutorial structure, enhancing hands-on learning by 25%",
+        "WasmEdge: restructured plugin documentation, cutting developer onboarding time by 50%",
+        "Decreased plugin-related issue reports by 20%"
+      ],
+      "links": [
+        {
+          "label": "AsyncAPI website PRs",
+          "url": "https://github.com/asyncapi/website/pulls/mhmohona"
+        },
+        {
+          "label": "WasmEdge docs PRs",
+          "url": "https://github.com/WasmEdge/docs/pulls/mhmohona"
+        },
+        {
+          "label": "Writing portfolio",
+          "url": "https://github.com/mhmohona/writing-portfolio"
+        }
+      ]
     },
     {
       "title": "Mentoring",
       "summary": "Grace Hopper, Hour of Code, Microsoft Azure ML mentoring.",
       "details": "Coding mentor at Grace Hopper Celebration Open Source Day, Hour of Code mentor, and Microsoft Azure ML Scholarship project showcasing mentor.",
       "url": "https://www.linkedin.com/in/mhmohona/",
-      "label": "LinkedIn profile"
+      "label": "LinkedIn profile",
+      "points": [
+        "Grace Hopper Celebration Open Source Day 2023: session on creating PRs in Node.js, mentored first pull requests",
+        "Hour of Code mentor",
+        "Microsoft Azure ML Scholarship: organized the GitHub repository, mentored participants and managed submissions"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn profile",
+          "url": "https://www.linkedin.com/in/mhmohona/"
+        }
+      ]
     },
     {
       "title": "Technical Writing",
       "summary": "Developer documentation and beginner-friendly explanations.",
       "details": "Developer documentation, guides, audits and beginner-friendly explanations. I believe good documentation is kindness: if someone new can read it and think 'okay, I can try this', it did its job.",
       "url": "https://medium.com/@mhmohona",
-      "label": "Writing on Medium"
+      "label": "Writing on Medium",
+      "points": [
+        "Midokura, 2025: developer site audit, navigation gaps, content mapping and documentation redesign",
+        "Season of Docs technical writer for AsyncAPI and WasmEdge",
+        "Developer documentation, guides and beginner-friendly explanations",
+        "Good documentation is kindness: if someone new can read it and think 'okay, I can try this', it did its job"
+      ],
+      "links": [
+        {
+          "label": "Writing portfolio",
+          "url": "https://github.com/mhmohona/writing-portfolio"
+        },
+        {
+          "label": "Writing on Medium",
+          "url": "https://medium.com/@mhmohona"
+        }
+      ]
     }
   ],
   "proof": "GSoC & Outreachy mentor/admin · Season of Docs technical writer · Documentation for Mozilla, conda-forge, AsyncAPI & WasmEdge",
