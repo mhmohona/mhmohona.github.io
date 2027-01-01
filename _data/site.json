@@ -17,7 +17,7 @@
       "label": "Scribe-Data on GitHub",
       "points": [
         "Outreachy intern, Round 23: built an automated system matching new Wikipedia articles with Wikidata items using Python",
-        "Category-based matching reached 100% accuracy in testing",
+        "Category-based article matching system",
         "GSoC 2024 intern: developed Scribe-Data CLI with modular architecture",
         "Implemented SPARQL queries to interact with Wikidata",
         "Later mentor and program administrator for GSoC and Outreachy newcomers"
@@ -44,7 +44,7 @@
       "url": "https://github.com/mozilla/glean-dictionary",
       "label": "Glean Dictionary on GitHub",
       "points": [
-        "Created 10 pull requests and 5 issues",
+        "Pull requests and issues improving the Glean Dictionary",
         "Improved functionality and reliability of the Glean Dictionary",
         "Documentation so developers understand telemetry data clearly"
       ],
@@ -84,10 +84,10 @@
       "url": "https://github.com/mhmohona/writing-portfolio",
       "label": "Writing portfolio",
       "points": [
-        "AsyncAPI: transformed documentation for 7 topics, boosting community engagement by 40%",
-        "Architected Killercoda tutorial structure, enhancing hands-on learning by 25%",
-        "WasmEdge: restructured plugin documentation, cutting developer onboarding time by 50%",
-        "Decreased plugin-related issue reports by 20%"
+        "AsyncAPI: transformed documentation across multiple topics to improve developer onboarding",
+        "Architected Killercoda tutorial structure for hands-on learning",
+        "WasmEdge: restructured plugin documentation to make onboarding easier",
+        "Improved documentation usability with clearer structure and visuals"
       ],
       "links": [
         {
