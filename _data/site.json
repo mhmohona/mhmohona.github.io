@@ -1,7 +1,7 @@
 {
   "name": "Mohona",
   "tagline": "I love open source",
-  "intro": "I help newcomers take their first steps in open source — through mentoring, documentation, and small, clear explanations. I am growing toward community building and developer advocacy, learning by doing the work with real communities.",
+  "intro": "I help newcomers take their first steps in open source — through mentoring, documentation, and small, clear explanations.",
   "about": [
     "I work with open-source communities — building spaces where newcomers feel welcome, mentoring contributors, and writing documentation that helps developers succeed. I explain technical things simply, in English and Bangla.",
     "Most of my work has been with communities like Wikimedia, Mozilla, conda-forge, AsyncAPI, and WasmEdge — sometimes as an intern, sometimes as a mentor, sometimes just as the person answering a beginner's first question. That journey, from nervous newcomer to program administrator, is why community building matters to me.",
