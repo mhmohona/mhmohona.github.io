@@ -1,10 +1,10 @@
 {
   "name": "Mohona",
   "tagline": "I love open source",
-  "intro": "I help newcomers take their first steps in open source — through mentoring, documentation, and small, clear explanations.",
+  "intro": "I build open-source communities — mentoring newcomers, writing documentation people actually understand, and helping developers take their first steps with confidence.",
   "about": [
-    "I work with open-source communities — writing documentation, mentoring newcomers, and helping contributors find their first steps. I enjoy explaining technical things simply, in English and Bangla.",
-    "Most of my work has been with communities like Wikimedia, Mozilla, conda-forge, AsyncAPI, and WasmEdge — sometimes as an intern, sometimes as a mentor, sometimes just as the person answering a beginner's first question.",
+    "I work with open-source communities — building spaces where newcomers feel welcome, mentoring contributors, and writing documentation that helps developers succeed. I explain technical things simply, in English and Bangla.",
+    "Most of my work has been with communities like Wikimedia, Mozilla, conda-forge, AsyncAPI, and WasmEdge — sometimes as an intern, sometimes as a mentor, sometimes just as the person answering a beginner's first question. That journey, from nervous newcomer to program administrator, is why community building matters to me.",
     "Beyond work, I am a mother of two, learning about parenting and early childhood development (ECD). Coding taught me patience; motherhood is teaching me why it matters — and I think a lot about how we keep childhood human in an AI world.",
     "I believe good documentation is kindness. If someone new can read it and think, “okay, I can try this,” then it did its job."
   ],
@@ -146,15 +146,16 @@
       ]
     }
   ],
-  "proof": "GSoC & Outreachy mentor/admin · Season of Docs technical writer · Documentation for Mozilla, conda-forge, AsyncAPI & WasmEdge",
+  "proof": "Community builder & developer advocate · GSoC and Outreachy mentor/admin · Season of Docs technical writer · Wikimedia, Mozilla, conda-forge, AsyncAPI, WasmEdge",
   "skills": [
+    "Community Building",
+    "Developer Advocacy",
+    "Mentoring",
     "Technical Writing",
     "Documentation",
+    "Open Source Programs",
     "Python",
     "Git & GitHub",
-    "Markdown",
-    "Mentoring",
-    "Community Programs",
     "English & Bangla"
   ],
   "samples": [
