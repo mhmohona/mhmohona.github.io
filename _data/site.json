@@ -5,16 +5,79 @@
   "about": [
     "I work with open-source communities — writing documentation, mentoring newcomers, and helping contributors find their first steps. I enjoy explaining technical things simply, in English and Bangla.",
     "Most of my work has been with communities like Wikimedia, Mozilla, conda-forge, AsyncAPI, and WasmEdge — sometimes as an intern, sometimes as a mentor, sometimes just as the person answering a beginner's first question.",
-    "Beyond work, I am a mother of two — and motherhood has opened a whole new world for me. I am learning about parenting and early childhood development (ECD), watching how little minds grow, play, and make sense of everything around them. It is slow, beautiful learning, and it is changing how I see teaching itself.",
-    "Coding taught me patience and problem-solving; motherhood is teaching me why those things matter. Now, as AI becomes part of how children learn and play, I find myself thinking as both a technologist and a parent — what helps, what harms, and how we keep childhood human in an AI world.",
+    "Beyond work, I am a mother of two, learning about parenting and early childhood development (ECD). Coding taught me patience; motherhood is teaching me why it matters — and I think a lot about how we keep childhood human in an AI world.",
     "I believe good documentation is kindness. If someone new can read it and think, “okay, I can try this,” then it did its job."
   ],
   "work": [
-    {"title":"Scribe / Wikidata","summary":"Google Summer of Code and Outreachy community work with Wikimedia projects.","details":"GSoC intern and Outreachy community work around Scribe-Data and Wikidata language data. I built CLI features, wrote docs, and later helped newcomers as mentor/admin.","url":"https://github.com/scribe-org/Scribe-Data","label":"Scribe-Data on GitHub"},
-    {"title":"Mozilla Glean Dictionary","summary":"Documentation and community contribution.","details":"Documentation contribution to Mozilla Glean Dictionary, helping developers understand telemetry data clearly.","url":"https://github.com/mozilla/glean-dictionary","label":"Glean Dictionary on GitHub"},
-    {"title":"conda-forge","summary":"Documentation and packaging community work.","details":"Community documentation and packaging work, including cf-infra-docs and feedstock maintenance.","url":"https://github.com/conda-forge/cf-infra-docs","label":"conda-forge docs"},
-    {"title":"AsyncAPI & WasmEdge","summary":"Google Season of Docs technical writing.","details":"Google Season of Docs technical writing for AsyncAPI Initiative and WasmEdge Runtime documentation.","url":"https://github.com/mhmohona/writing-portfolio","label":"Writing portfolio"},
-    {"title":"Mentoring","summary":"Grace Hopper, Hour of Code, and Microsoft Azure ML mentoring.","details":"Coding mentor at Grace Hopper Celebration Open Source Day, Hour of Code mentor, and Microsoft Azure ML Scholarship project showcasing mentor.","url":"https://www.linkedin.com/in/mhmohona/","label":"LinkedIn profile"},
-    {"title":"Technical Writing","summary":"Developer documentation and beginner-friendly explanations.","details":"Developer documentation, guides, audits and beginner-friendly explanations for open-source projects.","url":"https://medium.com/@mhmohona","label":"Writing on Medium"}
+    {
+      "title": "Scribe / Wikidata",
+      "summary": "Intern to mentor/admin in Wikimedia GSoC and Outreachy.",
+      "details": "Started as an Outreachy intern matching Wikipedia articles with Wikidata using Python, returned as GSoC 2024 intern building Scribe-Data CLI, then stayed as mentor and program administrator helping newcomers through GSoC and Outreachy.",
+      "url": "https://github.com/scribe-org/Scribe-Data",
+      "label": "Scribe-Data on GitHub"
+    },
+    {
+      "title": "Mozilla Glean Dictionary",
+      "summary": "Documentation so developers understand telemetry data clearly.",
+      "details": "Contributed documentation to Mozilla Glean Dictionary, helping developers find and understand telemetry metrics without guessing.",
+      "url": "https://github.com/mozilla/glean-dictionary",
+      "label": "Glean Dictionary on GitHub"
+    },
+    {
+      "title": "conda-forge",
+      "summary": "Documentation and packaging community work.",
+      "details": "Community documentation and packaging work, including cf-infra-docs and feedstock maintenance, so contributors can package software with less confusion.",
+      "url": "https://github.com/conda-forge/cf-infra-docs",
+      "label": "conda-forge docs"
+    },
+    {
+      "title": "AsyncAPI & WasmEdge",
+      "summary": "Season of Docs technical writer for two developer tools.",
+      "details": "Google Season of Docs technical writing for AsyncAPI Initiative and WasmEdge Runtime: guides and documentation written for developers meeting the tools for the first time.",
+      "url": "https://github.com/mhmohona/writing-portfolio",
+      "label": "Writing portfolio"
+    },
+    {
+      "title": "Mentoring",
+      "summary": "Grace Hopper, Hour of Code, Microsoft Azure ML mentoring.",
+      "details": "Coding mentor at Grace Hopper Celebration Open Source Day, Hour of Code mentor, and Microsoft Azure ML Scholarship project showcasing mentor.",
+      "url": "https://www.linkedin.com/in/mhmohona/",
+      "label": "LinkedIn profile"
+    },
+    {
+      "title": "Technical Writing",
+      "summary": "Developer documentation and beginner-friendly explanations.",
+      "details": "Developer documentation, guides, audits and beginner-friendly explanations. I believe good documentation is kindness: if someone new can read it and think 'okay, I can try this', it did its job.",
+      "url": "https://medium.com/@mhmohona",
+      "label": "Writing on Medium"
+    }
+  ],
+  "proof": "GSoC & Outreachy mentor/admin · Season of Docs technical writer · Documentation for Mozilla, conda-forge, AsyncAPI & WasmEdge",
+  "skills": [
+    "Technical Writing",
+    "Documentation",
+    "Python",
+    "Git & GitHub",
+    "Markdown",
+    "Mentoring",
+    "Community Programs",
+    "English & Bangla"
+  ],
+  "samples": [
+    {
+      "title": "Ins and Outs of Scribe-Data CLI",
+      "why": "Clear CLI documentation, written for first-time contributors.",
+      "url": "https://medium.com/@mhmohona"
+    },
+    {
+      "title": "Adding Authorization to Your Flask App",
+      "why": "Beginner-friendly guide that makes a hard topic feel doable.",
+      "url": "https://medium.com/@mhmohona"
+    },
+    {
+      "title": "Understanding Buildpacks",
+      "why": "Explains a complex developer tool in simple words.",
+      "url": "https://medium.com/@mhmohona"
+    }
   ]
 }
