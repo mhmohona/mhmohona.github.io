@@ -1,0 +1,5 @@
+title: Mohona
+description: Open source, mentoring, technical writing, motherhood and ECD learning.
+url: "https://mhmohona.github.io"
+markdown: kramdown
+permalink: /blog/:title/
